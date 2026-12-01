@@ -11,10 +11,11 @@ researcher_name: "Your Name"       # appears in email header
 # Describe your research — this is what the AI uses to score papers.
 # Write 3-5 sentences about your work, like you'd tell a colleague.
 research_context: |
-  I study exoplanet atmospheres using transmission spectroscopy
-  with JWST and ground-based instruments. I focus on hot Jupiters
-  and sub-Neptunes, particularly their atmospheric composition
-  and cloud properties.
+  I study the interstellar medium in Local Group galaxies, focusing on understanding the atomic neutral gas. I am interested in spiral arm galaxies, like M33 and M31.
+  I have worked on measuring the physical properties of the cold neutral medium using HI 21-cm absorption against background
+  radio continuum sources (VLA). I am interested in studying turbulence in the ISM, and what drives it, and how well does the stellar feedback couple
+  with the ISM and so on. I am interested in other types of ISM as well.
+
 
 # ── arXiv Categories ───────────────────────────
 # Which arXiv categories to monitor. Common ones:
@@ -22,18 +23,24 @@ research_context: |
 #   astro-ph.GA (galaxies)      astro-ph.CO (cosmology)
 #   astro-ph.HE (high energy)   astro-ph.IM (instrumentation)
 categories:
-  - astro-ph.EP
+  - astro-ph.GA
 
 # ── Keywords (word → weight 1-10) ──────────────
 # Higher weight = more important to you. Papers matching these
 # get pre-filtered before AI scoring. The setup wizard generates these.
 keywords:
-  transmission spectroscopy: 10
-  hot Jupiter atmosphere: 9
-  JWST: 7
-  sub-Neptune: 7
-  atmospheric retrieval: 8
-  cloud properties: 6
+  interstelar medium: 10
+  turbulence: 10
+  thermal phase: 8
+  Stellar feedback: 9
+  spiral galaxies: 7
+  CO emission: 7
+  kinematics and dynamics: 6
+  Neutral hydrogen clouds: 7
+  Supernova remnants: 7
+  radio lines: 6
+  
+  
 
 # Optional: add synonym / alias phrases for brittle terminology.
 # The digest already does fuzzy matching for close variants (plural, hyphenation,
@@ -49,31 +56,31 @@ keywords:
 # How YOUR name appears in arXiv author lists.
 # If you publish a paper, it gets a special celebration section!
 self_match:
-  - "Smith, J"
-  - "Jane Smith"
+  - "Stelea, I. A."
+  - "Ioana Andreea Stelea"
 
 # ── Research Authors ───────────────────────────
 # Papers by these people get a relevance boost in AI scoring.
 # Use partial name strings (matched case-insensitively).
 research_authors:
-  - Madhusudhan
+  - 
 
 # ── Colleagues ─────────────────────────────────
 # Papers by colleagues always appear, even if off-topic.
 # Great for staying social and sending congrats!
 colleagues:
-  people:
-    - name: Jane Smith
-      match: ["Smith, J"]
-      # Optional note shown in the digest for tracked people
-      note: "Teaches Stars and planets"
-  institutions:
-    - Aarhus University
+  people:[]
+  #   - name: 
+  #     match: ["Smith, J"]
+  #     # Optional note shown in the digest for tracked people
+  #     note: "Teaches Stars and planets"
+  # institutions:
+  #   - Aarhus University
 
 # ── Digest Mode ────────────────────────────────
 # "highlights" — only the best papers, higher threshold (default)
 # "in_depth"   — wider net, more papers, lower threshold
-digest_mode: "highlights"
+digest_mode: "in_depth"
 
 # ── Recipient Email View ───────────────────────
 # "deep_read"  — full cards with expanded context (default)
@@ -81,7 +88,7 @@ digest_mode: "highlights"
 recipient_view_mode: "deep_read"
 
 # ── Settings ───────────────────────────────────
-days_back: 4          # how many days to look back (4 covers weekend gaps)
+days_back: 7          # how many days to look back (4 covers weekend gaps)
 # max_papers and min_score are auto-set by digest_mode, but you can override:
 # max_papers: 8       # max papers in the main digest (highlights=6, in_depth=15)
 # min_score: 3        # minimum AI relevance score 1-10 (highlights=5, in_depth=2)
@@ -116,7 +123,7 @@ smtp_port: 587
 # ── Your Repository ───────────────────────────
 # Used for self-service links in emails (edit config, pause digest).
 # GitHub Actions auto-detects the current repo, so this mainly matters for local previews/manual runs.
-github_repo: ""          # Your fork's path, e.g. "janedoe/arxiv-digest" — enables self-service links in emails
+github_repo: "iostelea/arxiv-digest"          # Your fork's path, e.g. "janedoe/arxiv-digest" — enables self-service links in emails
 
 # Optional: override the "Re-run setup wizard" link in the email footer.
 # setup_url: "https://arxiv-digest-production-93ba.up.railway.app"
