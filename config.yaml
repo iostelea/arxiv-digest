@@ -1,0 +1,48 @@
+digest_name: "arXiv Digest"
+researcher_name: "Ioana Andreea Stelea"
+
+research_context: |
+  I study the interstellar medium in Local Group galaxies, focusing on understanding the atomic neutral gas. I am interested in spiral arm galaxies, like M33 and M31.
+  I have worked on measuring the physical properties of the cold neutral medium using HI 21-cm absorption against background
+  radio continuum sources (VLA). I am interested in studying turbulence in the ISM, and what drives it, and how well does the stellar feedback couple
+  with the ISM and so on. I am interested in other types of ISM as well.
+
+categories:
+  - astro-ph.GA
+
+keywords:
+  interstellar medium: 10
+  turbulence: 10
+  thermal phase: 8
+  Stellar feedback: 9
+  spiral galaxies: 7
+  CO emission: 7
+  kinematics and dynamics: 6
+  Neutral hydrogen clouds: 7
+  Supernova remnants: 7
+  radio lines: 6
+
+self_match:
+  - "Stelea, I. A."
+  - "Ioana Andreea Stelea"
+
+research_authors: []
+
+colleagues:
+  people: []
+
+digest_mode: "in_depth"
+recipient_view_mode: "deep_read"
+days_back: 7
+
+schedule: "mon_wed_fri"
+send_hour_utc: 7
+
+institution: ""
+department: ""
+tagline: ""
+
+smtp_server: "smtp.gmail.com"
+smtp_port: 587
+
+github_repo: "iostelea/arxiv-digest"
